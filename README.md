@@ -135,7 +135,6 @@ curl "http://localhost:5000/api/access?username=john.doe&resource=edit_data"
 ## 👤 Author
 
 **Ujjwal Dhakal**
-- LinkedIn: [linkedin.com/in/ujjwal-dhakal-67bb763a4](https://www.linkedin.com/in/ujjwal-dhakal-67bb763a4)
 - Email: dhakalujjwal16@gmail.com
 
 ---
